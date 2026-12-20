@@ -1,0 +1,4 @@
+# ElectroSuite Pro 1.0.0 — release validation
+Based on 0.9.8 RC. Calculation engine and storage keys retained. Version/cache updated, report approval label changed, browser test cache expectation derived from service worker, failures set nonzero exit code. Windows launcher added.
+Current execution: Node syntax checks passed; 180 engineering comparisons, 12 additional checks, 8 small algorithm comparisons and 3 target-policy checks passed. Browser/upgrade suite and installed standalone PWA not rerun for this release. Prior 0.9.8 browser results are historical, not certification of 1.0.0. Installation on Windows/iOS remains to be verified. No guarantee of bug-free operation.
+Additional current execution: Chromium direct HTML, 40 mobile tab checks passed at 360/390px, no pageerror. This does not test service worker or standalone installation.
